@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#060a11" />
+    <title>DINO RUSH — EVOLUTION</title>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-badge">DR</div>
+          <div>
+            <div class="brand-kicker" id="brand-pilot-line">CHRONO-SURVIVAL · LV 1</div>
+            <h1 class="brand-title">DINO RUSH <span>— EVOLUTION</span></h1>
+          </div>
+        </div>
+        <div class="nav-actions">
+          <button class="btn" id="btn-modes">Modes</button>
+          <button class="btn" id="btn-envs">Worlds</button>
+          <button class="btn" id="btn-garage">Garage</button>
+          <button class="btn" id="btn-evolution">Evolution</button>
+          <button class="btn" id="btn-missions">Missions</button>
+          <button class="btn" id="btn-board">Leaderboard</button>
+          <button class="btn" id="btn-multi">Multiplayer</button>
+          <button class="btn" id="btn-tutorial">Tutorial</button>
+          <button class="btn" id="btn-settings">Settings</button>
+          <button class="btn" id="btn-pause" disabled>Pause</button>
+          <button class="btn" id="btn-sound">Audio: ON</button>
+        </div>
+      </header>
+
+      <section class="hud-strip" aria-label="Telemetry HUD">
+        <div class="hud-card">
+          <div class="hud-label">Score</div>
+          <div class="hud-value cyan" id="hud-score">00000</div>
+        </div>
+        <div class="hud-card">
+          <div class="hud-label">Personal Best</div>
+          <div class="hud-value amber" id="hud-best">00000</div>
+        </div>
+        <div class="hud-card">
+          <div class="hud-label">Evolution</div>
+          <div class="hud-value emerald" style="font-size: 14px; line-height: 24px" id="hud-evo">
+            S1 · Proto-Hatchling
+          </div>
+        </div>
+        <div class="hud-card">
+          <div class="hud-label">Combo</div>
+          <div class="hud-value amber" id="hud-combo">×1.0</div>
+          <div class="mini-bar"><span id="hud-combo-bar"></span></div>
+        </div>
+        <div class="hud-card">
+          <div class="hud-label" id="hud-context-label">Sector / Echo</div>
+          <div class="hud-value" style="font-size: 14px; line-height: 24px" id="hud-context-val">
+            Ancient Lost World
+          </div>
+        </div>
+      </section>
+
+      <section class="stage-frame">
+        <canvas
+          id="game-canvas"
+          width="1120"
+          height="420"
+          aria-label="Dino Rush Evolution playfield"
+        ></canvas>
+
+        <div class="stage-hud-overlay">
+          <button class="hud-pill" id="btn-rewind" title="Rewind 2.4s (E)">
+            ◀◀ REWIND <strong id="hud-rewind-charges">2/3</strong>
+          </button>
+          <button class="hud-pill" id="btn-dash" title="Phase Surge Dash (Q / Shift)">
+            ⚡ SURGE <strong id="hud-dash-state">STAGE 3</strong>
+          </button>
+          <span class="hud-pill subtle" id="hud-distance-pill">0m · 390 u/s</span>
+        </div>
+
+        <div class="powerup-strip" id="powerup-strip"></div>
+        <div class="boss-bar-wrap hidden" id="boss-bar-wrap">
+          <span class="boss-label" id="boss-label">CHRONO-TITAN REX</span>
+          <div class="boss-track"><div class="boss-fill" id="boss-fill"></div></div>
+        </div>
+
+        <div class="toast-banner" id="toast-banner"></div>
+
+        <div class="overlay" id="stage-overlay">
+          <div class="modal-card" id="modal-container"></div>
+        </div>
+      </section>
+
+      <div class="controls-bar">
+        <div class="keycaps">
+          <kbd>Space</kbd>/<kbd>↑</kbd> Jump &nbsp;·&nbsp;
+          <kbd>↓</kbd> Duck/Slam &nbsp;·&nbsp;
+          <kbd>E</kbd> Rewind &nbsp;·&nbsp;
+          <kbd>Q</kbd>/<kbd>Shift</kbd> Surge &nbsp;·&nbsp;
+          <kbd>P</kbd> Pause &nbsp;·&nbsp;
+          <kbd>R</kbd> Restart
+        </div>
+        <div class="touch-controls">
+          <button class="touch-btn" id="touch-duck">DUCK</button>
+          <button class="touch-btn" id="touch-rewind">REWIND</button>
+          <button class="touch-btn" id="touch-jump">JUMP</button>
+        </div>
+      </div>
+
+      <footer class="site-footer" aria-label="Credits">
+        <div class="footer-label">DESIGNED &amp; DEVELOPED BY</div>
+        <div class="footer-credit">Made with MAK.</div>
+      </footer>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

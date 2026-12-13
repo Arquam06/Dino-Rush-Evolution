@@ -1,0 +1,24 @@
+{
+  "name": "dino-rush-evolution",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DINO RUSH — EVOLUTION: Next-generation intelligent endless survival runner with adaptive evolution, time rewind, echo ghosts, boss chases, and WebSocket multiplayer.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}
